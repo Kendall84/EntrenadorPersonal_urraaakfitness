@@ -1,3 +1,9 @@
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/big-shoulders-display-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/big-shoulders-display-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:900;font-display:swap;src:url(../fonts/big-shoulders-display-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/barlow-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/barlow-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/barlow-latin-600-normal.woff2) format('woff2')}
 /* URRAAAK FITNESS — estilo "forja": café oscuro, dorado y hueso */
 @property --b{syntax:"<percentage>";inherits:false;initial-value:-30%}
 :root{
@@ -262,3 +268,6 @@ html:has(dialog[open]){overflow:hidden}
   .sesiones-fotos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem}
   .sesiones-fotos figure{flex:0 0 72%;scroll-snap-align:start}
 }
+
+/* Evita el desplazamiento lateral en el celular por los elementos que entran de lado */
+main{overflow-x:clip}
