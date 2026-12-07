@@ -1,8 +1,0 @@
-Fotos usadas en la página:
-
-rair-principal.jpg  -> portada
-rair-sobre-mi.jpg   -> sección "Sobre mí"
-galeria-1.jpg ... galeria-6.jpg -> galería "En acción"
-entreno-1.jpg ... entreno-5.jpg -> portadas de los videos (carpeta videos/)
-
-Para cambiar una foto, reemplaza el archivo con el mismo nombre (formato .jpg, menos de 300 KB).

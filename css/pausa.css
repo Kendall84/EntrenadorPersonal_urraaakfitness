@@ -1,0 +1,13 @@
+@font-face{font-family:BS;font-weight:900;src:url(../fonts/big-shoulders-display-latin-900-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:BR;font-weight:500;src:url(../fonts/barlow-latin-500-normal.woff2) format("woff2");font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{min-height:100%;background:#17100A;color:#F7EEDB;font-family:BR,system-ui,sans-serif}
+body{display:grid;place-items:center;min-height:100vh;padding:2rem;text-align:center;background:radial-gradient(circle at 80% 10%,rgba(228,166,42,.22),transparent 45%),#17100A}
+main{max-width:34rem}
+h1{font-family:BS,Impact,sans-serif;font-weight:900;font-size:clamp(3rem,14vw,6rem);line-height:.9;color:#FFD65C;text-transform:uppercase}
+.marca{font-family:BS,Impact,sans-serif;font-weight:900;font-size:1.6rem;letter-spacing:.04em;margin-bottom:1.4rem}
+.marca b{color:#FFD65C}
+p{margin-top:1.2rem;font-size:1.15rem;line-height:1.5;color:#C2AF92}
+.contacto{margin-top:1.8rem;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.contacto a{color:#17100A;background:#FFD65C;text-decoration:none;font-weight:500;padding:.8rem 1.3rem;border-radius:.2rem}
+.contacto a:focus-visible{outline:3px solid #F7EEDB;outline-offset:3px}

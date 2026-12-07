@@ -14,3 +14,7 @@ El archivo `_headers` aplica los encabezados de seguridad si se publica con Clou
 ## Dominio propio
 Cuando se compre el dominio (por ejemplo urraaakfitness.com): crear un archivo `CNAME` con el dominio, apuntar el DNS a GitHub Pages
 y actualizar `og:url` y `og:image` en `index.html`. No crear el `CNAME` antes de tener el dominio, porque la página dejaría de abrirse.
+
+## Página en pausa (desde 2026-12-07)
+El sitio está apagado a petición del dueño. La versión completa está guardada en el tag `pagina-activa`.
+Para reactivarla: `git revert <commit de la pausa>` (o `git checkout pagina-activa -- .`) y subir a `main`.
