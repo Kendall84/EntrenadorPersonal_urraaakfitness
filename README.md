@@ -16,5 +16,5 @@ Cuando se compre el dominio (por ejemplo urraaakfitness.com): crear un archivo `
 y actualizar `og:url` y `og:image` en `index.html`. No crear el `CNAME` antes de tener el dominio, porque la página dejaría de abrirse.
 
 ## Página en pausa (desde 2026-12-07)
-El sitio está apagado a petición del dueño. La versión completa está guardada en el tag `pagina-activa`.
-Para reactivarla: `git revert <commit de la pausa>` (o `git checkout pagina-activa -- .`) y subir a `main`.
+El sitio está apagado a petición del dueño. La versión completa está en el commit `3f82f94` del historial.
+Para reactivarla: `git revert <commit de la pausa>` (o `git checkout 3f82f94 -- .`) y subir a `main`.
